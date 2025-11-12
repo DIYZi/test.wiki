@@ -12,6 +12,22 @@ Xiaomi DGNWG05LM/ZHWG11LM
 <br><br>
 </div>
 
+Изобретать велосипед мне не понадобилось, в [***WIKI***](https://openlumi.github.io/wiki/) доступна вся информация о том где и какие контакты задействованы на плате шлюза для питания и прошивки. И за один вечер я создал проект платы переходника.
+
+<div align="center">
+<img src="https://github.com/DIYZi/test/blob/main/images/xiaomi_HOMEd_POWER.jpg"/>
+<br>
+<img src="https://github.com/DIYZi/test/blob/main/images/xiaomi_HOMEd_UART.jpg"/>
+<br><br>
+</div>
+
+<div align="center">
+<img src="https://github.com/DIYZi/test/blob/main/images/xiaomi_HOMEd_PCB.jpg"/>
+<img src="https://github.com/DIYZi/test/blob/main/images/xiaomi_HOMEd_2.jpg"/>
+<br><br>
+</div>
+
+
 
 После нескольких лет эксплуатации разных релейных модулей у меня сформировались конкретные претензии к ним и четкое представление как оптимально исправить болячки подобных систем.
 
