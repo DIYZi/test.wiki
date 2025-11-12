@@ -42,7 +42,7 @@ Xiaomi DGNWG05LM/ZHWG11LM
 * данная плата шлюза не является суперкомпьютером и поэтому не ждите от нее высокой скорости загрузки(1-2 минуты это норма)
 * помните что память в шлюзе не предназначена для активной перезаписи, и если вы в установленном Home Assistant/HOMEd будете сохранять историю со всех устройств, то очень велик шанс что она быстро умрет.
 
-## Вся документация и ссылки
+# Вся документация и ссылки
 
 [![xiaomi_gw_hack](https://img.shields.io/badge/Telegram-2CA5E0?logo=Telegram&logoColor=2CA5E0&labelColor=white&color=2CA5E0)](https://t.me/xiaomi_gw_hack) <sup>**- Телеграмм группа проекта XIAOMI hack**</sup>
 
@@ -50,7 +50,7 @@ Xiaomi DGNWG05LM/ZHWG11LM
 
 [![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/xiaomi-base) <sup>**- полный открытый проект на EasyEDA**</sup>
 
-## Где можно обсудить и купить Zigbee DIY устройства
+# Где можно обсудить и купить Zigbee DIY устройства
 
 [![DIY&Zi](https://img.shields.io/badge/Telegram-2CA5E0?logo=Telegram&logoColor=2CA5E0&labelColor=white&color=2CA5E0)](https://t.me/Novgorod_DIYZi) <sup>**- Купить сделанные мной DIY Zigbee устройства**</sup>
 
