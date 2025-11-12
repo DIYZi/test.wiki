@@ -36,9 +36,28 @@ Xiaomi DGNWG05LM/ZHWG11LM
 
 Подробно пересказывать про установку OpenWRT и другого софта на шлюз я не буду, все очень подробно описано в [***WIKI***](https://openlumi.github.io/wiki/) Openlumi проекта. Но расскажу про 3 важных момента:
 
-* для сброса WiFi настроек у шлюза нужно нажать кнопку, держать нажатой от 8 до 14 секунд и отпустить (не дольше!)подробнее [***ТУТ***](https://openlumi.github.io/wiki/ru/faq/general/how-do-i-reset-the-gateway-to-the-factory-state.html)
+* для сброса WiFi настроек у шлюза нужно нажать кнопку, держать нажатой от 8 до 14 секунд и отпустить (не дольше!) подробнее [***ТУТ***](https://openlumi.github.io/wiki/ru/faq/general/how-do-i-reset-the-gateway-to-the-factory-state.html).
 * данная плата шлюза не является суперкомпьютером и поэтому не ждите от нее высокой скорости загрузки(1-2 минуты это норма)
 * помните что память в шлюзе не предназначена для активной перезаписи, и если вы в Home Assistant/HOMEd будете сохранять историю со всех устройств, то очень велик шанс что она быстро умрет.
+
+## Вся документация и ссылки 
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/test/tree/main/files) <sup>**- Gerber/BOM/схема/3D-case для всех кто желает самостоятельно изготовить этот проект**</sup>
+
+[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/xiaomi-base) <sup>**- полный открытый проект на EasyEDA**</sup>
+
+## Где можно обсудить и купить Zigbee DIY устройства
+
+[![DIY&Zi](https://img.shields.io/badge/Telegram-2CA5E0?logo=Telegram&logoColor=2CA5E0&labelColor=white&color=2CA5E0)](https://t.me/Novgorod_DIYZi) <sup>**- Купить сделанные мной DIY Zigbee устройства**</sup>
+
+[![ZigБазар](https://img.shields.io/badge/Zigбазар-FF0000?logo=zigbee&logoColor=FF0000&labelColor=white&color=FF0000)](https://t.me/zigbazar) <sup>**- Купить другие DIY Zigbee устройства**</sup>
+
+[![ZigБазарим](https://img.shields.io/badge/Болталка-FF0000?logo=zigbee&logoColor=FF0000&labelColor=white&color=FF0000)](https://t.me/ZigBazarim) <sup>**- Обсудить любые DIY Zigbee устройства**</sup>
+
+[**Вернутся в начало**](https://github.com/DIYZi/test/wiki)
+
+> [!NOTE]
+> Большая просьба, если Вы увидели ошибку или неточность в этом описании, сообщите [***мне***](https://t.me/Novgorod_DIYZi) о ней!
 
 
 
@@ -228,27 +247,3 @@ Xiaomi DGNWG05LM/ZHWG11LM
 4. к устройству в режиме GPIO/SENSOR можно подключать и датчики I2C, и более того даже любых модулей поддерживаемых в конфигураторе прошивок [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/)
 5. фактически это zigbee платформа для Вашего творчества с восемью выходами GPIO, в заводском корпусе с креплением на DIN рейку и огромным выбором поддерживаемых модулей в [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/)
 
-## Вся документация и ссылки 
-
-[![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005006402587288.html) <sup>**- здесь продаются реле DC5V/12V/24V питание, съёмные, NO/COM/NC до 6А тонкое DIN**</sup>
-
-[![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008124204643.html) <sup>**- здесь продаются реле SSR твердотельное DC5V/12V/24V питание, съёмные, до 4А на 220в DIN**</sup>
-
-[![Aliexpress](https://img.shields.io/badge/Aliexpress-FF0000?logo=aliexpress&logoColor=FF0000&labelColor=white&color=FF0000)](https://aliexpress.ru/item/1005008156611317.html) <sup>**- здесь продаются реле DC24V питание, съёмные, до 5А очень маленький модуль DIN**</sup>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/test/tree/main/files) <sup>**- Gerber/BOM/схема/Firmware для всех кто желает самостоятельно изготовить этот реле**</sup>
-
-[![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/RFS_IO8x_CC2652) <sup>**- полный открытый проект на EasyEDA**</sup>
-
-## Где можно обсудить и купить Zigbee DIY устройства
-
-[![DIY&Zi](https://img.shields.io/badge/Telegram-2CA5E0?logo=Telegram&logoColor=2CA5E0&labelColor=white&color=2CA5E0)](https://t.me/Novgorod_DIYZi) <sup>**- Купить сделанные мной DIY Zigbee устройства**</sup>
-
-[![ZigБазар](https://img.shields.io/badge/Zigбазар-FF0000?logo=zigbee&logoColor=FF0000&labelColor=white&color=FF0000)](https://t.me/zigbazar) <sup>**- Купить другие DIY Zigbee устройства**</sup>
-
-[![ZigБазарим](https://img.shields.io/badge/Болталка-FF0000?logo=zigbee&logoColor=FF0000&labelColor=white&color=FF0000)](https://t.me/ZigBazarim) <sup>**- Обсудить любые DIY Zigbee устройства**</sup>
-
-[**Вернутся в начало**](https://github.com/DIYZi/test/wiki)
-
-> [!NOTE]
-> Большая просьба, если Вы увидели ошибку или неточность в этом описании, сообщите [***мне***](https://t.me/Novgorod_DIYZi) о ней!
