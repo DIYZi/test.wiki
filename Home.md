@@ -25,7 +25,9 @@
 <div align="center">
 <img src="https://github.com/DIYZi/test/blob/main/images/AQM_PCB.jpg"/>
 <br>
-** вот такой внешний вид моего нового релиза платы **
+
+**вот такой внешний вид моего нового релиза платы**
+
 <img src="https://github.com/DIYZi/test/blob/main/images/AQM_PCB_3D.jpg"/>
 <br><br>
 </div>
