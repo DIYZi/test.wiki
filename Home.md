@@ -107,7 +107,7 @@
 
 [![AQM_V1](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=AZQebhlUAYw&t)  <sup>**- подробное видео о первом релизе устройстве от популярного блогера SGH**</sup>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/test/tree/main/files) <sup>**- Gerber/BOM/Schematic/Firmware для всех кто желает самостоятельно изготовить этот устройство**</sup>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/test/tree/main/files) <sup>**- Gerber/BOM/Schematic/3D-case для всех кто желает самостоятельно изготовить этот устройство**</sup>
 
 [![EasyEDA](https://img.shields.io/badge/EasyEDA-white?logo=EasyEDA&logoColor=white&labelColor=1765F6)](https://oshwlab.com/novgorod73/AQM) <sup>**- Full open source project on EasyEDA**</sup>
  
